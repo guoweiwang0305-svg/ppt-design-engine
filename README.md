@@ -10,7 +10,7 @@
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python 3.11+" /></a>
   <a href="https://pypi.org/project/pydantic/"><img src="https://img.shields.io/badge/Pydantic-v2-E92063" alt="Pydantic v2" /></a>
   <a href="https://typer.tiangolo.com/"><img src="https://img.shields.io/badge/CLI-Typer-009688" alt="Typer CLI" /></a>
-  <a href="https://github.com/guoweiwang0305-svg/ppt-design-engine/actions"><img src="https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions" /></a>
+  <a href="https://github.com/guoweiwang0305-svg/ppt-design-engine/actions/workflows/ci.yml"><img src="https://github.com/guoweiwang0305-svg/ppt-design-engine/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
 </p>
 
 <p align="center">
