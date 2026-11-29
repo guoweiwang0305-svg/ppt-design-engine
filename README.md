@@ -206,7 +206,7 @@ See the [roadmap](docs/ROADMAP.md) for status and next milestones.
 ```bash
 uv sync --extra dev
 uv run pytest
-uv run ruff check .
+uv run ruff check src tests
 ```
 
 Please keep new modules typed, deterministic where possible, covered by tests and explicit about their limitations. See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution conventions.
